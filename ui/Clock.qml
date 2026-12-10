@@ -14,6 +14,10 @@ Card {
         onTriggered: clock.now = new Date()
     }
 
+    CheckBox {
+        anchors.
+    }
+
     ColumnLayout {
         anchors.centerIn: parent
         spacing: 0
